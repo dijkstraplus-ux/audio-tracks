@@ -1,4 +1,4 @@
-// The parts of the Tracks plugin that need no page: the project file and its operations, the measuring, the WAV bytes,
+// The parts of the Multitrack Mixer plugin that need no page: the project file and its operations, the measuring, the WAV bytes,
 // and the skill's splice script. Run: node --test test/audio-tracks.test.mjs
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'

@@ -1,4 +1,4 @@
-# Tracks
+# Multitrack Mixer
 
 English | [Chinese](README.zh-CN.md)
 
