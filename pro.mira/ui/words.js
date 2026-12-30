@@ -34,6 +34,7 @@ const Words = (() => {
     exported: ['已导出 {0}', 'Exported {0}', '{0} を書き出しました'],
     lowered: ['已导出 {0}，混音过载 {1} dB，整体压低了', 'Exported {0}; the mix was {1} dB over, so it was turned down', '{0} を書き出しました（{1} dB 超過のため全体を下げました）'],
     exportBig: ['超过 100 MB，已写进输入框，可交给智能体导出', 'Over 100 MB: the request is in the message box for the agent', '100 MB を超えるため、エージェントへの依頼を入力欄に入れました'],
+    exportBigNoBox: ['超过 100 MB，要交给智能体导出：先打开一个会话，再点一次导出', 'Over 100 MB: open a session for the agent, then export again', '100 MB を超えるためエージェントが書き出します。会話を開いてからもう一度書き出してください'],
     exportAsk: ['按 {0} 的设置把混音导出成 WAV', 'Export the mix of {0} to WAV with its settings', '{0} の設定どおりにミックスを WAV に書き出してください'],
     pressAgain: ['再点一次导出', 'Press Export again', 'もう一度「書き出し」を押してください'],
     exportFailed: ['没导出成：{0}', 'Export failed: {0}', '書き出せませんでした：{0}'],

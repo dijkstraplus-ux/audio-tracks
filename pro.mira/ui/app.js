@@ -616,8 +616,9 @@
     const seconds = duration(), frames = Math.ceil(seconds * S.rate), name = Files.meta().name
     const bits = 44 + frames * 6 <= EXPORT_MAX ? 24 : 44 + frames * 4 <= EXPORT_MAX ? 16 : 0
     if (!bits || S.thin) {
-      space.ui.fillComposer(`${t('exportAsk', name)}\n`)
-      return space.ui.toast(t('exportBig'))
+      // Mira 0.0.941+ answers { ok: false, code } when nothing was filled in; older versions answer nothing.
+      const r = await space.ui.fillComposer(`${t('exportAsk', name)}\n`)
+      return space.ui.toast(t(r?.ok === false ? 'exportBigNoBox' : 'exportBig'))
     }
     S.busy = true
     progress()
